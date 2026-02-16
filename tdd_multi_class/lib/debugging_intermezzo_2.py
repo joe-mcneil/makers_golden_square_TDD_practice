@@ -18,7 +18,7 @@ def factorial(n):
         n -= 1
     return product
 
-# print(factorial(5))
+print(factorial(5))
 # Expected: 120 (the result of: 5 * 4 * 3 * 2 * 1)
 # Actual: 0
 
